@@ -1,0 +1,32 @@
+{
+  "name": "Richard Williams",
+  "github": "RichardW1003",
+  "email": "Richardmwilliams1003@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/richard-williams-257069424/",
+  "bio": "",
+  "theme": "blue",
+  "skills": [
+    "Hardware & Operating Systems",
+    "Networking Settings (IPv4)",
+    "Client Virtualization",
+    "Command Line Diagnostics (CLI)",
+    "Malware Remediation Best Practices",
+    "Troubleshooting & Boot Recovery"
+  ],
+  "headlines": [
+    "Help Desk Technician",
+    "Entry-Level Cybersecurity Analyst"
+  ],
+  "labs": [
+    "c1_1",
+    "c1_2",
+    "c1_3",
+    "c1_4",
+    "c1_5"
+  ],
+  "statusBadges": [
+    "veteran"
+  ],
+  "clearanceStatus": "eligible",
+  "clearanceLevel": "secret"
+}
